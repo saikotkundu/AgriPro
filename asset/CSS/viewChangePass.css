@@ -1,0 +1,100 @@
+/* Center the card on page */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f1faff;
+    color: #333;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+html, body {
+    overflow: hidden; /* ✅ removes scrollbars */
+}
+
+
+/* Form container */
+.page-content {
+    display: flex;
+    justify-content: center;
+    align-items: top;
+    width: 100%;
+}
+
+/* Table styled like a card */
+.password-table {
+    width: 800px;
+    border-collapse: separate;
+    border-spacing: 0;
+    background-color: #fff;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    padding: 20px;
+    
+}
+
+/* Header */
+.password-table th {
+    background-color: #4CAF50;
+    color: white;
+    padding: 18px;
+    text-align: center;
+    font-size: 1.3em;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+/* Cells */
+.password-table td {
+    padding: 12px 16px;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95em;
+}
+
+.password-table tr:last-child td {
+    border-bottom: none;
+}
+
+/* Inputs */
+.password-table input[type="password"] {
+    width: 100%;
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 0.95em;
+}
+
+/* Button */
+.password-table button {
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    font-size: 1em;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+    transition: background-color 0.2s ease;
+}
+
+.password-table button:hover {
+    background-color: #45a049;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .page-content {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .password-table {
+        width: 100%;
+    }
+}

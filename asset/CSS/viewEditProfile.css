@@ -1,0 +1,229 @@
+/* Professional Edit Profile Styles - Force Override */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif !important;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+    color: #333 !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    min-height: 100vh !important;
+}
+
+/* Override navigation CSS for edit profile page */
+.page-content {
+    margin-top: var(--navbar-height) !important;
+    padding: 15 !important;
+    min-height: calc(100vh - var(--navbar-height)) !important;
+}
+
+/* Professional Form Container - Increased Width */
+.edit-profile-container {
+    background: rgba(255, 255, 255, 0.95);
+    backdrop-filter: blur(10px);
+    border-radius: 20px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    padding: 50px; /* Increased padding from all sides */
+    width: 100%;
+    max-width: 800px; /* Increased width from 600px to 800px */
+    margin: 0 auto;
+}
+
+/* Professional Table Styling - Force Full Width */
+table {
+    width: 100% !important;
+    border-collapse: collapse !important;
+    background: transparent !important;
+    border: none !important;
+    table-layout: auto !important; /* Allow natural table layout */
+    min-width: 100% !important;
+}
+
+/* Ensure table cells use full width */
+td {
+    padding: 20px !important;
+    font-size: 16px !important;
+    border-bottom: 1px solid #e9ecef !important;
+    vertical-align: top !important;
+    width: auto !important;
+    box-sizing: border-box !important;
+}
+
+/* Make input fields take full available width - Force Override */
+input[type="text"],
+input[type="email"],
+input[type="date"],
+select {
+    width: 100% !important;
+    padding: 15px 20px !important;
+    margin: 8px 0 !important;
+    border: 2px solid #e1e5e9 !important;
+    border-radius: 10px !important;
+    font-size: 16px !important;
+    box-sizing: border-box !important;
+    background: #f8f9fa !important;
+    transition: all 0.3s ease !important;
+    font-family: inherit !important;
+    min-width: 0 !important;
+    max-width: 100% !important;
+}
+
+/* Header Styles */
+th {
+    background: linear-gradient(135deg, #4CAF50, #45a049);
+    color: white;
+    padding: 20px;
+    text-align: center;
+    font-size: 1.5em;
+    font-weight: 600;
+    border-radius: 15px 15px 0 0;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+/* Table Cell Styles */
+td:first-child {
+    font-weight: 600;
+    color: #4CAF50;
+    width: 30%;
+    background: rgba(76, 175, 80, 0.05);
+}
+
+/* Professional Input Fields - Focus States */
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="date"]:focus,
+select:focus {
+    outline: none;
+    border-color: #4CAF50;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(76, 175, 80, 0.1);
+    transform: translateY(-2px);
+}
+
+/* Professional Validation Messages */
+.message {
+    color: #dc3545;
+    font-size: 0.9em;
+    font-weight: 500;
+    margin-top: 5px;
+    display: block;
+}
+
+/* Professional Profile Image */
+img {
+    border-radius: 50%;
+    border: 4px solid #4CAF50;
+    margin-bottom: 20px;
+    box-shadow: 0 8px 25px rgba(76, 175, 80, 0.3);
+    transition: all 0.3s ease;
+}
+
+img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 12px 30px rgba(76, 175, 80, 0.4);
+}
+
+/* Professional Message Section */
+#message {
+    margin-top: 20px;
+    font-size: 1.1em;
+    font-weight: 600;
+    color: #4CAF50;
+    text-align: center;
+    padding: 15px;
+    background: rgba(76, 175, 80, 0.1);
+    border-radius: 10px;
+    border-left: 4px solid #4CAF50;
+}
+
+/* Professional Form Layout */
+.form-row {
+    display: flex;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-row td:first-child {
+    min-width: 150px;
+}
+
+/* 🔧 Force reset navigation logo */
+.nav-logo {
+    all: unset !important; /* Remove every inherited style */
+    display: inline-block !important;
+    font-size: 1.5rem !important;
+    font-weight: bold !important;
+    color: #4CAF50 !important;
+    text-decoration: none !important;
+    cursor: pointer !important;
+    background: transparent !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    border: none !important;
+    box-shadow: none !important;
+    text-shadow: none !important;
+    transition: color 0.3s ease !important;
+}
+
+.nav-logo:hover {
+    color: #45a049 !important;
+    background: none !important;
+    transform: none !important;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .page-content {
+        padding: 20px !important; /* Maintain padding on smaller screens */
+    }
+    
+    .edit-profile-container {
+        padding: 30px; /* Maintain good padding on tablets */
+        margin: 0;
+        max-width: 100%;
+    }
+    
+    .form-row {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    
+    td:first-child {
+        width: 100%;
+        background: transparent;
+        padding-bottom: 5px;
+    }
+    
+    button {
+        width: 100%;
+        margin: 10px 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .page-content {
+        padding: 15px !important; /* Maintain padding on mobile */
+    }
+    
+    .edit-profile-container {
+        padding: 25px; /* Maintain padding on mobile */
+        margin: 0;
+    }
+    
+    th {
+        font-size: 1.2em;
+        padding: 15px;
+    }
+    
+    td {
+        padding: 15px;
+    }
+    
+    input[type="text"],
+    input[type="email"],
+    input[type="date"],
+    select {
+        padding: 12px 15px;
+        font-size: 14px;
+    }
+}
