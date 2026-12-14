@@ -472,11 +472,11 @@ CREATE TABLE `survey_feedback` (
 - **Feedback Viewing**: Access to feedback analytics
 
 ### 👨‍🌾 Farmer
-- **Blog Viewing**: Read and search blogs
-- **Feedback Submission**: Submit survey feedback
-- **Chat Platform**: Full chat functionality
-- **Profile Management**: Complete profile control
-- **Search Functionality**: Search users and content
+- **Blog Viewing**: Read and search blogs.
+- **Feedback Submission**: Submit survey feedback.
+- **Chat Platform**: Full chat functionality.
+- **Profile Management**: Complete profile control.
+- **Search Functionality**: Search users and content.
 
 ## 📚 API Documentation
 
